@@ -53,7 +53,7 @@ sudo systemctl daemon-reload && sudo systemctl enable --now waste-detector
 
 Flash the Nano from `firmware/Nano_code/` (see [firmware/README.md](firmware/README.md)).
 
-Not in git (copy them by hand): the Hailo model `~/waste/waste.hef` (YOLO26n, 2026-11-19 build, compiled for
+The Hailo model `~/waste/waste.hef` (YOLO26n, 2026-11-19 build, compiled for
 Hailo-8L) and the HailoRT 4.23.0 Python environment `~/hailo_venv`.
 
 ## Run a mission
