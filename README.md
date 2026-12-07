@@ -116,3 +116,6 @@ See [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md). The ones that bite most 
   this field. Always do the 2D Pose Estimate, and check it with `ros2 topic echo /amcl_pose --once`.
 - **Detector class order**: `CLASSES` in `hailo_waste_detector.py` must match the order the model was trained
   with. If organic reads as metal, fix that list.
+
+## The robot
+<img width="500" alt="Screenshot of the robot." src="https://github.com/user-attachments/assets/8f842462-a0a7-495a-b51d-0ff074a9a399" />
