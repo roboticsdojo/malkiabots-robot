@@ -1,5 +1,9 @@
 # Malkiabots robot (Robotics Dojo 2026)
 
+
+## The robot
+<img width="500" alt="Screenshot of the robot." src="https://github.com/user-attachments/assets/8f842462-a0a7-495a-b51d-0ff074a9a399" />
+
 A 4-wheel skid-steer waste-sorting robot. It reads the waste type from a screen with a camera, collects the
 item at the matching loading chute, picks a route at the gate, and drops the item in the matching bin, all
 autonomously, in under 3 minutes.
@@ -116,6 +120,3 @@ See [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md). The ones that bite most 
   this field. Always do the 2D Pose Estimate, and check it with `ros2 topic echo /amcl_pose --once`.
 - **Detector class order**: `CLASSES` in `hailo_waste_detector.py` must match the order the model was trained
   with. If organic reads as metal, fix that list.
-
-## The robot
-<img width="500" alt="Screenshot of the robot." src="https://github.com/user-attachments/assets/8f842462-a0a7-495a-b51d-0ff074a9a399" />
